@@ -8,10 +8,8 @@ The 6 modules
 6	Ask the Library (later) ->	AI Q&A answering only from your verified data, with citations ->	Your database
 
 
-
-Tech stack for a solo Java developer
-
 Layer	Choice	Why
+
 Backend	Spring Boot (Java)	You already know Java
 Database	PostgreSQL (Neon or Supabase free tier)	Imports from the YAML files
 Frontend	Next.js + React Flow + Leaflet	Graph, map and SEO. Start with 2 weeks of React basics
