@@ -28,6 +28,7 @@ Every entry needs at least one primary or scholarly source, such as a Persian ch
 Add a confidence label and show sources side by side where historians disagree. This makes the site harder to dismiss.
 Keep an "old claim vs current status" field, for example demolished 1669, mosque built, new temple 2024.
 Say clearly whenever the evidence is traditional, not documented.
+
 90-day roadmap
 Weeks	Goal
 1–2	Repo, licence, data schema, CONTRIBUTING.md, and 20 seed entries (Shiva, Parvati, Ganesha, Kartikeya, Nandi and key temples)
