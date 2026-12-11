@@ -6,3 +6,43 @@ The 6 modules
 4	Pilgrimage Atlas ->	Map of Jyotirlingas, Shakti Peethas, Char Dham and more, with route planner and rituals ->	OpenStreetMap, Leaflet
 5	History and Archaeology ->	Timeline of dynasties, temples, inscriptions, travellers, and documented destruction and rebuilding ->	ASI reports, inscriptions, Persian chronicles, gazetteers
 6	Ask the Library (later) ->	AI Q&A answering only from your verified data, with citations ->	Your database
+
+
+
+Tech stack for a solo Java developer
+Layer	Choice	Why
+Backend	Spring Boot (Java)	You already know Java
+Database	PostgreSQL (Neon or Supabase free tier)	Imports from the YAML files
+Frontend	Next.js + React Flow + Leaflet	Graph, map and SEO. Start with 2 weeks of React basics
+Search	PostgreSQL full-text, or Meilisearch later	Free
+Hosting	Vercel (frontend), Render or Railway (API)	Free tiers
+Audio and images	Cloudflare R2 or GitHub Releases	Cheap or free
+Licensing for a real open-source project
+Code: Apache-2.0 or MIT.
+Content you write: CC BY-SA 4.0.
+Third-party translations: use only public-domain ones, and record each licence in the data.
+Secrets: never commit passwords. An earlier document had a plaintext admin password in it, so treat that one as exposed and change it. Use environment variables and GitHub secrets.
+Contributor rules: a CONTRIBUTING.md that asks for a source for every claim.
+Handling contested history (temple destruction and similar)
+Every entry needs at least one primary or scholarly source, such as a Persian chronicle, an inscription, an ASI report or a named historian.
+Add a confidence label and show sources side by side where historians disagree. This makes the site harder to dismiss.
+Keep an "old claim vs current status" field, for example demolished 1669, mosque built, new temple 2024.
+Say clearly whenever the evidence is traditional, not documented.
+90-day roadmap
+Weeks	Goal
+1–2	Repo, licence, data schema, CONTRIBUTING.md, and 20 seed entries (Shiva, Parvati, Ganesha, Kartikeya, Nandi and key temples)
+3–5	Spring Boot API, YAML importer, entity page
+6–7	Flow Explorer graph on the home page
+8–9	Pilgrimage Atlas with all 12 Jyotirlingas
+10–11	Mantra Hub with 15 mantras: Panchakshari, Mahamrityunjaya, Rudra Gayatri and others, with sources
+12	Public launch, a "good first issue" list, and a post sharing the repo
+Where I would start
+
+Build one complete vertical slice instead of everything at once. A good choice is "Shiva": 12 Jyotirlingas + 15 mantras + the Shiva Purana intro. That gives you:
+
+a graph,
+a map,
+a mantra page,
+and a text page, all working end to end.
+
+It makes a strong demo for attracting contributors, and the same pattern then repeats for Vishnu, Devi and the other traditions.
