@@ -10,6 +10,7 @@ The 6 modules
 
 
 Tech stack for a solo Java developer
+
 Layer	Choice	Why
 Backend	Spring Boot (Java)	You already know Java
 Database	PostgreSQL (Neon or Supabase free tier)	Imports from the YAML files
