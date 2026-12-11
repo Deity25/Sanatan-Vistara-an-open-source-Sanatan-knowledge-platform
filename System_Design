@@ -16,6 +16,7 @@ Frontend	Next.js + React Flow + Leaflet	Graph, map and SEO. Start with 2 weeks o
 Search	PostgreSQL full-text, or Meilisearch later	Free
 Hosting	Vercel (frontend), Render or Railway (API)	Free tiers
 Audio and images	Cloudflare R2 or GitHub Releases	Cheap or free
+
 Licensing for a real open-source project
 Code: Apache-2.0 or MIT.
 Content you write: CC BY-SA 4.0.
