@@ -1,0 +1,8 @@
+The 6 modules
+#	Module	What users get	Free data source
+1	Flow Explorer ->	Interactive graph starting from Shiva, expanding to deities, sages, temples, texts and events ->	Your own data in Git
+2	Library ->	Vedas, Upanishads, Gita, Puranas in Sanskrit, transliteration and translation, with search ->	GRETIL, Wikisource, sacred-texts.com, public-domain translations
+3	Mantra Hub ->	Devanagari, IAST, meaning, history, audio, and a "chant along" mode ->	Your own recordings, public-domain audio
+4	Pilgrimage Atlas ->	Map of Jyotirlingas, Shakti Peethas, Char Dham and more, with route planner and rituals ->	OpenStreetMap, Leaflet
+5	History and Archaeology ->	Timeline of dynasties, temples, inscriptions, travellers, and documented destruction and rebuilding ->	ASI reports, inscriptions, Persian chronicles, gazetteers
+6	Ask the Library (later) ->	AI Q&A answering only from your verified data, with citations ->	Your database
